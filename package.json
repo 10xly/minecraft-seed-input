@@ -1,0 +1,39 @@
+{
+  "name": "minecraft-seed-input",
+  "version": "1.1.0",
+  "description": "Process seeds like Minecraft does and hash them if they are not number.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "minecraft",
+    "seed"
+  ],
+  "author": "me",
+  "license": "MIT",
+  "dependencies": {
+    "@is-(unknown)/is-function": "^1.0.0",
+    "@is-(unknown)/is-true": "^1.5.1",
+    "@socketoverride/assert__call-bind": "^1.0.7-assert--call-bind",
+    "construct-new-second": "^1.0.0",
+    "es-logical-and-operator": "^1.0.0",
+    "es-logical-not-operator": "^1.0.0",
+    "es-logical-nullish-coalescing-operator": "^1.0.0",
+    "es-logical-optional-chaining": "^1.0.0",
+    "es-logical-or-operator": "^1.0.0",
+    "examplebyraji": "^1.0.0",
+    "five": "^0.8.0",
+    "function.call-x": "^1.0.0",
+    "important-extremely-useful-classes": "^3.1.0",
+    "number-zero": "^1.0.3",
+    "numbertwenty": "^1.0.4",
+    "numero": "^0.1.1",
+    "subtract": "^0.0.3",
+    "uncurried-intrinsics": "^1.0.3",
+    "uncurry-x": "^1.0.1",
+    "undefined-is-a-function": "^0.1.0",
+    "utf8-byte-length": "^1.0.5",
+    "validate.io-less-than": "^1.0.2"
+  }
+}
