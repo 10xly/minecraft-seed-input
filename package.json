@@ -1,17 +1,22 @@
 {
   "name": "minecraft-seed-input",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Process seeds like Minecraft does and hash them if they are not number.",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "keywords": [
     "minecraft",
     "seed"
   ],
-  "author": "me",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/10xly/minecraft-seed-input"
+  },
   "license": "MIT",
+  "author": "me",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "dependencies": {
     "@is-(unknown)/is-function": "^1.0.0",
     "@is-(unknown)/is-true": "^1.5.1",
@@ -35,5 +40,6 @@
     "undefined-is-a-function": "^0.1.0",
     "utf8-byte-length": "^1.0.5",
     "validate.io-less-than": "^1.0.2"
-  }
+  },
+  "devDependencies": {}
 }
